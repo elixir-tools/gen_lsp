@@ -47,6 +47,7 @@ defmodule GenLSP.MixProject do
   defp docs() do
     [
       main: "GenLSP",
+      extras: ["guides/supervised-work.md"],
       nest_modules_by_prefix: [
         "GenLSP.Requests",
         "GenLSP.Notifications",
@@ -65,7 +66,7 @@ defmodule GenLSP.MixProject do
         GitHub: @source_url,
         Sponsor: "https://github.com/sponsors/mhanberg"
       },
-      files: ~w(lib LICENSE mix.exs README.md .formatter.exs)
+      files: ~w(lib guides LICENSE mix.exs README.md .formatter.exs)
     ]
   end
 end
